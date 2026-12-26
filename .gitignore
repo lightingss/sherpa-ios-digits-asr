@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# 模型（~150 MB，scripts/download_models.sh 下载，不进 git）
+/Models/
+Examples/DigitsASRApp/DigitsASRApp/Models/*
+!Examples/DigitsASRApp/DigitsASRApp/Models/README.txt
