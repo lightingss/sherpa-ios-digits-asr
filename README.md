@@ -107,6 +107,7 @@ AVAudioEngine tap → 16 kHz mono Float32 → RMS 人声检测（阈值 0.0025�
 ### 谁在用
 
 - [9x9: Times Tables Math Game](https://apps.apple.com/app/id6822958189) — 「喊出答案就开枪」的九九乘法游戏，这套识别链路就是它的 iOS 语音输入
+- 不想装 App 可以先试 9x9 的免费网页练题版（浏览器 Web Speech API）：<https://vsoho.work/times-tables/>
 
 ### 许可
 
@@ -216,6 +217,7 @@ Source: 9x9 `DEVELOPMENT_LOG.md`, 2026-11-12 (“three-platform WAV stability te
 ### Used by
 
 - [9x9: Times Tables Math Game](https://apps.apple.com/app/id6822958189) — the “say the answer, take the shot” times-tables game; this pipeline is its iOS speech input
+- Free browser practice for the same times tables (no install, Web Speech API): <https://vsoho.work/times-tables/>
 
 ### License
 
